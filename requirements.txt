@@ -1,0 +1,9 @@
+dotenv
+langchain
+langchain_huggingface
+pydantic
+openai
+tiktoken
+python-dotenv
+langchain_core
+langchain_tavily
